@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmad Raza — Software Engineer</title>
+  <desc id="desc">Building AI automation, full-stack products and the cloud infrastructure they run on.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="400" rx="24"/></clipPath>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="960" cy="140" r="470">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" gradientUnits="userSpaceOnUse" cx="60" cy="430" r="440">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.136"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.1" fill="#FFFFFF" fill-opacity="0.09"/>
+    </pattern>
+    <radialGradient id="dotsFade" gradientUnits="userSpaceOnUse" cx="940" cy="200" r="420">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dotsMask"><rect width="1200" height="400" fill="url(#dotsFade)"/></mask>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FAFAFA"/>
+      <stop offset="1" stop-color="#FAFAFA" stop-opacity="0.74"/>
+    </linearGradient>
+    <linearGradient id="topEdge" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="1000" y2="0">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tail" gradientUnits="userSpaceOnUse" x1="1110" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#3F3F46"/>
+      <stop offset="1" stop-color="#3F3F46" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .flow { stroke-dasharray: 4 8; animation: flow 1.4s linear infinite; }
+    .pulse { opacity: 0.45; animation: pulse 3.2s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.75; } }
+    @media (prefers-reduced-motion: reduce) { .flow, .pulse { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="#09090B"/>
+    <rect width="1200" height="400" fill="url(#glow)"/>
+    <rect width="1200" height="400" fill="url(#glow2)"/>
+    <rect width="1200" height="400" fill="url(#dots)" mask="url(#dotsMask)"/>
+    <path d="M200 0.75H1000" stroke="url(#topEdge)" stroke-width="1.5"/>
+
+    <text x="72" y="96" class="mono" font-size="15" letter-spacing="2.8" fill="#A78BFA">SOFTWARE ENGINEER · LAHORE, PAKISTAN</text>
+    <text x="69" y="176" class="sans" font-size="76" font-weight="700" letter-spacing="-2.2" fill="url(#nameFill)">Ahmad Raza</text>
+    <text class="sans" font-size="22" fill="#A1A1AA">
+      <tspan x="72" y="224">Building AI automation, full-stack products</tspan>
+      <tspan x="72" y="256">and the cloud infrastructure they run on.</tspan>
+    </text>
+    <g>
+      <rect x="72.5" y="288.5" width="144" height="35" rx="17.5" fill="#111114" stroke="#27272A"/>
+      <text x="144.5" y="311" text-anchor="middle" class="mono" font-size="14" fill="#A1A1AA">AI Automation</text>
+    </g>
+    <g>
+      <rect x="227.5" y="288.5" width="118" height="35" rx="17.5" fill="#111114" stroke="#27272A"/>
+      <text x="286.5" y="311" text-anchor="middle" class="mono" font-size="14" fill="#A1A1AA">Full-Stack</text>
+    </g>
+    <g>
+      <rect x="356.5" y="288.5" width="153" height="35" rx="17.5" fill="#111114" stroke="#27272A"/>
+      <text x="433" y="311" text-anchor="middle" class="mono" font-size="14" fill="#A1A1AA">Cloud &amp; DevOps</text>
+    </g>
+
+    <g transform="translate(940 200) scale(1.1) translate(-940 -200)">
+    <path d="M830 135H884M996 135H1050" stroke="#3F3F46" stroke-width="1.5"/>
+    <path class="flow" d="M830 135H884M996 135H1050" stroke="#A78BFA" stroke-width="1.5"/>
+    <path d="M1110 135H1200" stroke="url(#tail)" stroke-width="1.5"/>
+    <path d="M900 167V233M980 167V233" stroke="#3F3F46" stroke-width="1.5" stroke-dasharray="3 5"/>
+
+    <path d="M800 105H818Q830 105 830 117V153Q830 165 818 165H800A30 30 0 0 1 800 105Z" fill="#111114" stroke="#3F3F46" stroke-width="1.5"/>
+    <path transform="translate(788 123) scale(1)" d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z" fill="none" stroke="#A1A1AA" stroke-width="1.60" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect class="pulse" x="884" y="103" width="112" height="64" rx="14" fill="#7C3AED" filter="url(#blur)"/>
+    <rect x="884" y="103" width="112" height="64" rx="14" fill="#111114" stroke="#A78BFA" stroke-width="1.5"/>
+    <path transform="translate(927 122) scale(1.0833333333333333)" d="M11 3.5c.7 4.6 2.9 6.8 7.5 7.5-4.6.7-6.8 2.9-7.5 7.5-.7-4.6-2.9-6.8-7.5-7.5 4.6-.7 6.8-2.9 7.5-7.5zM18.5 3v4M16.5 5h4" fill="none" stroke="#A78BFA" stroke-width="1.57" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="1050" y="105" width="60" height="60" rx="14" fill="#111114" stroke="#3F3F46" stroke-width="1.5"/>
+    <path transform="translate(1068 123) scale(1)" d="M7.5 18.5h9.25a4.25 4.25 0 0 0 .6-8.46A6 6 0 0 0 5.9 11.3 3.6 3.6 0 0 0 7.5 18.5zM12 15.5v-5M9.75 12.5 12 10.25l2.25 2.25" fill="none" stroke="#A1A1AA" stroke-width="1.60" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <circle cx="900" cy="255" r="22" fill="#111114" stroke="#3F3F46" stroke-width="1.5"/>
+    <path transform="translate(891 246) scale(0.75)" d="M8 8h8v8H8zM10 4.5V8M14 4.5V8M10 16v3.5M14 16v3.5M4.5 10H8M4.5 14H8M16 10h3.5M16 14h3.5" fill="none" stroke="#A1A1AA" stroke-width="2.13" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="980" cy="255" r="22" fill="#111114" stroke="#3F3F46" stroke-width="1.5"/>
+    <path transform="translate(971 246) scale(0.75)" d="M5 6c0-1.4 3.1-2.5 7-2.5s7 1.1 7 2.5-3.1 2.5-7 2.5S5 7.4 5 6zM5 6v12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5" fill="none" stroke="#A1A1AA" stroke-width="2.13" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <circle cx="830" cy="135" r="4" fill="#09090B" stroke="#3F3F46" stroke-width="1.5"/> <circle cx="884" cy="135" r="4" fill="#09090B" stroke="#3F3F46" stroke-width="1.5"/> <circle cx="996" cy="135" r="4" fill="#09090B" stroke="#3F3F46" stroke-width="1.5"/> <circle cx="1050" cy="135" r="4" fill="#09090B" stroke="#3F3F46" stroke-width="1.5"/> <circle cx="1110" cy="135" r="4" fill="#09090B" stroke="#3F3F46" stroke-width="1.5"/>
+    <rect x="896" y="163" width="8" height="8" transform="rotate(45 900 167)" fill="#09090B" stroke="#3F3F46" stroke-width="1.5"/> <rect x="976" y="163" width="8" height="8" transform="rotate(45 980 167)" fill="#09090B" stroke="#3F3F46" stroke-width="1.5"/>
+
+    <text x="800" y="190" text-anchor="middle" class="mono" font-size="13" fill="#71717A">webhook</text> <text x="940" y="190" text-anchor="middle" class="mono" font-size="13" fill="#71717A">ai agent</text> <text x="1080" y="190" text-anchor="middle" class="mono" font-size="13" fill="#71717A">deploy</text>
+    <text x="900" y="299" text-anchor="middle" class="mono" font-size="13" fill="#71717A">llm</text> <text x="980" y="299" text-anchor="middle" class="mono" font-size="13" fill="#71717A">vector db</text>
+  </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="23.5" fill="none" stroke="#27272A"/>
+</svg>

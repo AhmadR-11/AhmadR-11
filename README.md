@@ -1,365 +1,173 @@
-<div align="center">
+<!--
+  Profile README for github.com/AhmadR-11
+  - Banner and link buttons live in assets/. Edit .github/scripts/build-assets.mjs, then run:
+      node .github/scripts/build-assets.mjs
+  - The activity card is rebuilt twice a day by .github/workflows/profile-assets.yml
+    and published to the `output` branch.
+-->
 
-<!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ahmad%20Raza&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35&desc=AI%20Automation%20%7C%20Full-Stack%20%7C%20DevOps%20%7C%20Cloud&descSize=18&descAlignY=62&descAlign=50&descFontColor=a78bfa" />
-
-</div>
-
-<!-- ANIMATED TYPING -->
-<div align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=%F0%9F%A4%96+AI+Automation+%26+Agentic+Workflows+%28n8n%2C+LangGraph%29;%E2%9A%A1+Full-Stack+Engineering+%28Next.js%2C+Node.js%2C+Python%29;%E2%98%81%EF%B8%8F+Cloud+%26+DevOps+Infrastructure+%28AWS%2C+Terraform%2C+Docker%2C+K8s%29;%F0%9F%A7%A0+Building+Production-Grade+Autonomous+AI+Pipelines" alt="Typing SVG" />
+<p align="center">
+  <a href="https://ahmadraza-dev.netlify.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <img src="assets/banner-light.svg" width="100%" alt="Ahmad Raza, Software Engineer. Building AI automation, full-stack products and the cloud infrastructure they run on.">
+    </picture>
   </a>
-</div>
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://ahmadraza-dev.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="40" alt="Portfolio"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ahmad-raza-53482b316/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>&nbsp;
+  <a href="mailto:ahmadraza792003@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="40" alt="Email"></picture></a>&nbsp;
+  <a href="https://leetcode.com/YDt2clcqcJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-leetcode-dark.svg"><img src="assets/link-leetcode-light.svg" height="40" alt="LeetCode"></picture></a>
+</p>
 
-<!-- SOCIAL & TECH BADGES -->
-<div align="center">
+<br>
 
-  <a href="https://www.linkedin.com/in/ahmad-raza-53482b316/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://n8n.io">
-    <img src="https://img.shields.io/badge/n8n-AI_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  </a>
-  <a href="https://ahmad123-portfolio.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://github.com/AhmadR-11">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:ahmadraza792003@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/YDt2clcqcJ">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
+I'm a software engineer who turns manual, multi-step business processes into dependable software: **AI workflows** that make decisions, **full-stack products** people rely on, and the **cloud infrastructure** they run on.
 
-</div>
+- **Now** — building [TalentFlow AI](https://github.com/AhmadR-11/talentflow-ai) and [NicheRadar](https://github.com/AhmadR-11/NicheRadar), autonomous pipelines powered by n8n, LLM agents and vector search.
+- **Open to** — full-time engineering roles in AI, full-stack or DevOps, and freelance automation projects.
 
-<br/>
-
-<!-- PROFILE VIEWS & FOLLOWERS -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AhmadR-11&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/AhmadR-11?style=for-the-badge&color=7c3aed&label=FOLLOWERS" />
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-<div align="center">
-
-![Open for Opportunities](https://img.shields.io/badge/Status-Open_for_Opportunities-00C853?style=for-the-badge&logo=github&logoColor=white)
-![Location](https://img.shields.io/badge/Location-Lahore,_Pakistan_%F0%9F%87%B5%F0%9F%87%B0-1A1F2C?style=for-the-badge)
-![Education](https://img.shields.io/badge/Education-BS_Software_Engineering_%40_FAST--NUCES-7C3AED?style=for-the-badge)
-
-</div>
-
-<br/>
-
-> **Software Engineer** specializing in **AI Automation (n8n)**, **Autonomous Agentic Systems**, **Full-Stack Platforms**, and **Cloud DevOps Infrastructure**. Passionate about transforming complex business workflows into self-healing, automated digital ecosystems.
-
-<br/>
+## Selected work
 
 <table>
 <tr>
-<td width="50%">
-
-### 🤖 AI & Automation Systems
-- **n8n Workflows**: Enterprise AI automation, webhooks, multi-step API integrations
-- **Agentic AI**: Autonomous agents built with **LangGraph**, **OpenAI GPT-4o**, and **AutoGen**
-- **Vector Search**: Semantic search & RAG pipelines using **Pinecone**, **Qdrant**, and **pgvector**
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AhmadR-11/talentflow-ai">TalentFlow AI</a></h3>
+<p><b>Autonomous recruitment pipeline.</b> Sources candidates, parses résumés, ranks them against the job description with embeddings and runs GPT-4o assessments, orchestrated end to end in n8n.</p>
+<p><code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>OpenAI</code> <code>Qdrant</code> <code>n8n</code></p>
+<details>
+<summary>Highlights</summary>
+<ul>
+<li>Candidate sourcing from LinkedIn, Upwork and Indeed via Apify</li>
+<li>Résumé parsing with Affinda; job-description matching on OpenAI embeddings in Qdrant</li>
+<li>Asynchronous GPT-4o skill assessments and interviews</li>
+<li>Weighted composite scoring with AI-written verdicts on a live HR dashboard</li>
+<li>Automated candidate emails with n8n and Resend</li>
+</ul>
+</details>
 </td>
-<td width="50%">
-
-### ⚡ Full-Stack & Cloud DevOps
-- **Modern Web**: High-performance applications with **Next.js 14**, **NestJS**, **Node.js**, and **Python**
-- **Databases**: Relational & NoSQL data models using **PostgreSQL**, **MongoDB**, and **Redis**
-- **Cloud Infrastructure**: Immutable infrastructure with **AWS**, **Terraform**, **Docker**, and **Kubernetes**
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AhmadR-11/NicheRadar">NicheRadar</a></h3>
+<p><b>AI market &amp; niche intelligence.</b> Collects trend signals, search demand and competitor data, then uses LLMs to score each niche and write a structured market report.</p>
+<p><code>Next.js</code> <code>Python</code> <code>OpenAI</code> <code>n8n</code> <code>PostgreSQL</code></p>
+<details>
+<summary>Highlights</summary>
+<ul>
+<li>AI-driven web scraping and LLM analysis of trend and search-volume signals</li>
+<li>Scores the competitive landscape and monetisation potential of every niche</li>
+<li>Structured market-intelligence reports with automated score metrics</li>
+<li>n8n and OpenAI orchestration for background ingestion and synthesis</li>
+</ul>
+</details>
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-| 🚀 Currently Engineering | 🤝 Open For |
-| :--- | :--- |
-| • [**TalentFlow AI**](https://github.com/AhmadR-11/TalentFlow-AI) — Autonomous recruitment pipeline using n8n & OpenAI<br/>• [**NicheRadar**](https://github.com/AhmadR-11/NicheRadar) — AI-powered market & niche discovery platform | • **Freelance AI, Full-Stack & DevOps Projects**<br/>• **Full-Time Engineering & DevOps Roles**<br/>• **AI Automation & Cloud Collaborations** |
-
-</div>
-
----
-
-## 🏆 Executive Engineering Metrics
-
-<div align="center">
-
-![Total Contributions](https://img.shields.io/badge/Total_Contributions-310%2B-7C3AED?style=for-the-badge&logo=github&logoColor=white)
-![Public Repositories](https://img.shields.io/badge/Public_Repositories-32-00C853?style=for-the-badge&logo=github&logoColor=white)
-![Commit Activity](https://img.shields.io/badge/Commit_Status-Active-1A1F2C?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats-eight-nu.vercel.app/api?username=AhmadR-11&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=AhmadR-11&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=A78BFA" />
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="50%" src="https://github-readme-stats-eight-nu.vercel.app/api/top-langs?username=AhmadR-11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=ffffff&langs_count=8" />
-</div>
-
----
-
-## 🚀 Featured Projects
-
-### 🎓 Projectify — AI-Powered FYP Management Platform
-> Multi-tenant ecosystem with 4 user-role portals, real-time messaging, AI plagiarism detection
-
-
 <table>
 <tr>
-<td>
-
-**✦ What it does**
-- Multi-tenant FYP portal for 4 user roles (students, supervisors, panels, admins)
-- AI plagiarism engine: PDF/DOCX → Cohere 1024-dim embeddings → Pinecone cosine similarity
-- Real-time encrypted messaging via Socket.IO + Redis adapter
-- Automated CRON-based meeting reminders & hardware approval flows
-- CI/CD via Nixpacks/Docker on Railway + Cloudflare R2 asset storage
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AhmadR-11/Projectify">Projectify</a></h3>
+<p><b>AI-powered FYP management platform.</b> Multi-tenant platform that runs university final-year projects across four role-based portals, with AI plagiarism detection and real-time messaging.</p>
+<p><code>Next.js</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Cohere</code> <code>Pinecone</code> <code>Socket.IO</code> <code>Redis</code> <code>Docker</code></p>
+<details>
+<summary>Highlights</summary>
+<ul>
+<li>Portals for students, supervisors, evaluation panels and admins</li>
+<li>Plagiarism engine: PDF/DOCX → Cohere 1024-dim embeddings → Pinecone cosine similarity</li>
+<li>Real-time encrypted messaging over Socket.IO with a Redis adapter</li>
+<li>Cron-driven meeting reminders and hardware-approval workflows</li>
+<li>Nixpacks/Docker deploys on Railway, with assets on Cloudflare R2</li>
+</ul>
+</details>
 </td>
-<td>
-
-**⚡ Tech Stack**
-
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Cohere](https://img.shields.io/badge/Cohere-AI-39594e?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-Vector-000?style=flat-square)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AhmadR-11/NovaHire">NovaHire</a></h3>
+<p><b>Privacy-first applicant tracking system.</b> Microservices ATS with employer and candidate portals, where résumé scoring runs on local models so candidate data never leaves the infrastructure.</p>
+<p><code>Next.js</code> <code>Express</code> <code>Python</code> <code>MongoDB</code> <code>RabbitMQ</code> <code>spaCy</code></p>
+<details>
+<summary>Highlights</summary>
+<ul>
+<li>Node.js API gateway with RabbitMQ for asynchronous service communication</li>
+<li>Employer dashboard and candidate portal with real-time application tracking</li>
+<li>On-premise résumé analysis and scoring with spaCy and local generative models</li>
+</ul>
+</details>
 </td>
 </tr>
 </table>
 
----
-
-### 🤖 [TalentFlow AI](https://github.com/AhmadR-11/TalentFlow-AI) — Autonomous Recruitment Pipeline
-> Zero-human-intervention hiring: sourcing → screening → ranking, all via AI
-
 <table>
 <tr>
-<td>
-
-**✦ What it does**
-- Scrapes LinkedIn, Upwork & Indeed candidates via Apify
-- Parses resumes through Affinda, computes JD-match via OpenAI Embeddings + Qdrant
-- GPT-4o-powered async skill assessments & interviews
-- Weighted composite scoring → AI-generated verdicts on live HR dashboard
-- n8n orchestration + Resend for automated email workflows
-
-</td>
-<td>
-
-**⚡ Tech Stack**
-
-![Next.js](https://img.shields.io/badge/Next.js%2014-black?style=flat-square&logo=next.js)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![OpenAI](https://img.shields.io/badge/GPT--4o-412991?style=flat-square&logo=openai&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-6f42c1?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Apify](https://img.shields.io/badge/Apify-00B07D?style=flat-square)
-
+<td valign="top">
+<h3>AWS Secure Two-Tier Architecture</h3>
+<p><b>Infrastructure as code.</b> A production-style AWS environment provisioned entirely with Terraform and Packer: a custom VPC, a load-balanced auto-scaling web tier and an isolated RDS database tier.</p>
+<p><code>Terraform</code> <code>Packer</code> <code>VPC</code> <code>EC2</code> <code>ALB</code> <code>Auto Scaling</code> <code>RDS</code> <code>CloudWatch</code> <code>IAM</code> <code>SSM</code></p>
+<details>
+<summary>Highlights</summary>
+<ul>
+<li>Custom VPC (<code>10.0.0.0/16</code>) with public and private subnets, NAT gateway and route tables</li>
+<li>Application Load Balancer → Auto Scaling Group on EC2 → private RDS tier</li>
+<li>CloudWatch alarms drive horizontal auto-scaling</li>
+<li>Remote Terraform state in encrypted S3 with DynamoDB locking</li>
+<li>IAM roles and SSM Session Manager for bastion-less, SSH-free access</li>
+</ul>
+</details>
 </td>
 </tr>
 </table>
 
----
-
-### 🎯 [NicheRadar](https://github.com/AhmadR-11/NicheRadar) — AI-Powered Niche & Market Intelligence
-> Automated market & niche discovery platform leveraging AI data synthesis and trend analytics
+## Stack
 
 <table>
 <tr>
-<td>
-
-**✦ What it does**
-- Automated market & niche discovery platform leveraging AI web scraping & LLM analysis
-- Analyzes trend signals, search volume, competitor landscape, and monetization potential
-- Generates structured market intelligence reports with automated score metrics
-- n8n & OpenAI orchestration for background data ingestion & synthesis
-
-</td>
-<td>
-
-**⚡ Tech Stack**
-
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-
-</td>
+<td><b>Languages</b></td>
+<td><code>TypeScript</code> <code>JavaScript</code> <code>Python</code> <code>SQL</code> <code>C++</code></td>
 </tr>
-</table>
-
----
-
-### 📋 NovaHire — AI-Powered ATS (Applicant Tracking System)
-> Microservices-based dual-portal platform with privacy-first resume scoring
-
-<table>
 <tr>
-<td>
-
-**✦ What it does**
-- Node.js API gateway + RabbitMQ message broker for async microservices
-- Dual portal: employer dashboard + candidate portal with real-time tracking
-- spaCy + local GenAI for privacy-first, on-prem resume analysis & scoring
-- No data leaves the infrastructure — fully air-gapped AI pipeline
-
-</td>
-<td>
-
-**⚡ Tech Stack**
-
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
-![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square)
-
-</td>
+<td><b>AI &amp; automation</b></td>
+<td><code>n8n</code> <code>LangGraph</code> <code>AutoGen</code> <code>OpenAI API</code> <code>Cohere</code> <code>RAG</code> <code>Pinecone</code> <code>Qdrant</code> <code>pgvector</code></td>
 </tr>
-</table>
-
----
-
-### ☁️ AWS Secure Two-Tier Architecture (IaC)
-> Production-grade cloud infra provisioned entirely with Terraform + Packer
-
-<table>
 <tr>
-<td>
-
-**✦ What it does**
-- Custom VPC (10.0.0.0/16) — public/private subnets, NAT Gateway, route tables
-- ALB → ASG/EC2 web tier → isolated RDS database tier
-- CloudWatch alarms driving Horizontal Auto-Scaling
-- Terraform state: encrypted S3 + DynamoDB locking
-- IAM roles + SSM for zero-SSH bastion-less access
-
-</td>
-<td>
-
-**⚡ Tech Stack**
-
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Packer](https://img.shields.io/badge/Packer-02A8EF?style=flat-square&logo=packer&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![RDS](https://img.shields.io/badge/RDS-527FFF?style=flat-square&logo=amazonrds&logoColor=white)
-![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white)
-
-</td>
+<td><b>Full-stack</b></td>
+<td><code>React</code> <code>Next.js</code> <code>Node.js</code> <code>NestJS</code> <code>Express</code> <code>FastAPI</code> <code>Socket.IO</code> <code>RabbitMQ</code></td>
 </tr>
-</table>
-
----
-
-## ⚙️ Enterprise Tech Stack
-
-<div align="center">
-
-| Architectural Domain | Technologies & Infrastructure |
-|:---:|:---|
-| **🤖 AI & Automation** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_GPT--4o-412991?style=for-the-badge&logo=openai&logoColor=white) ![Cohere](https://img.shields.io/badge/Cohere-39594E?style=for-the-badge) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge) ![Qdrant](https://img.shields.io/badge/Qdrant-6F42C1?style=for-the-badge) |
-| **⚡ Full-Stack Core** | ![Next.js](https://img.shields.io/badge/Next.js_14-000000?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
-| **🗄️ Databases & Caching** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
-| **☁️ Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GH_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) |
-
-</div>
-
----
-
-## 💼 Experience & Career Roadmap
-
-<table>
 <tr>
-<td width="25%">
-
-#### 🎓 2022 – 2026
-**FAST-NUCES**
-- BS Software Engineering
-- Data Structures, OS, Cloud & Distributed Systems
-
-</td>
-<td width="25%">
-
-#### 💼 Jun 2025
-**Nexium**
-- Full-Stack & DevOps Engineer
-- Microservices, CI/CD, React, Node.js & Cloud Infra
-
-</td>
-<td width="25%">
-
-#### 🤖 Jan 2026
-**AI & Automation**
-- Independent AI Engineering
-- n8n Workflows, Agentic AI, Autonomous Pipelines
-
-</td>
-<td width="25%">
-
-#### 🎓 Jun 2026
-**Graduation Target**
-- Degree Completion
-- Open for Full-Time & High-Impact Engineering Roles
-
-</td>
+<td><b>Data</b></td>
+<td><code>PostgreSQL</code> <code>MongoDB</code> <code>MySQL</code> <code>Redis</code> <code>Prisma</code></td>
+</tr>
+<tr>
+<td><b>Cloud &amp; DevOps</b></td>
+<td><code>AWS</code> <code>Terraform</code> <code>Packer</code> <code>Docker</code> <code>Kubernetes</code> <code>Nginx</code> <code>GitHub Actions</code> <code>Jenkins</code></td>
+</tr>
+<tr>
+<td><b>AI-assisted dev</b></td>
+<td><code>Claude Code</code> <code>Cursor</code> <code>GitHub Copilot</code> <code>Gemini CLI</code> <code>OpenAI Codex</code></td>
 </tr>
 </table>
 
----
+## Experience
 
-## 🧠 AI Engineering Environment
+- **Independent AI & Automation Engineer** &nbsp;<sub>JAN 2026 – PRESENT</sub><br>
+  n8n workflows, agentic AI systems and autonomous pipelines.
+- **Full-Stack & DevOps Engineer, Nexium** &nbsp;<sub>JUN 2025</sub><br>
+  Microservices, CI/CD, React and Node.js applications, cloud infrastructure.
+- **BS Software Engineering, FAST-NUCES** &nbsp;<sub>2022 – 2026</sub><br>
+  Data structures, operating systems, cloud and distributed systems.
 
-<div align="center">
+## On GitHub
 
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
-![Cursor IDE](https://img.shields.io/badge/Cursor%20IDE-1A1A2E?style=for-the-badge&logo=cursor&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
+<a href="https://github.com/AhmadR-11?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmadR-11/AhmadR-11/output/activity-dark.svg">
+    <img src="https://raw.githubusercontent.com/AhmadR-11/AhmadR-11/output/activity-light.svg" width="100%" alt="GitHub activity over the last 12 months, and most-used languages across public repositories">
+  </picture>
+</a>
 
-</div>
+<br>
+<br>
 
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=gradient&customColorList=6,11,20&height=150&section=footer&text=Let's%20Build%20Something%20Exceptional&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=65" />
-
-**📍 Lahore, Pakistan &nbsp;·&nbsp; 📞 +92 326-4226414 &nbsp;·&nbsp; 📧 ahmadraza792003@gmail.com**
-
-</div>
+<p align="center">
+  <b>Have a process worth automating?</b> Let's talk: <a href="mailto:ahmadraza792003@gmail.com">ahmadraza792003@gmail.com</a>
+</p>
